@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Counter</title>
+</head>
+<body>
+
+    <h1 id="marks">50</h1>
+
+    <button id="addBtn">Add Bonus Marks</button>
+    <button id="deductBtn">Deduct Marks</button>
+
+    <script>
+        let marks = 50;
+
+        const marksHeading = document.querySelector("#marks");
+        const addButton = document.querySelector("#addBtn");
+        const deductButton = document.querySelector("#deductBtn");
+
+        function addMarks() {
+            marks += 5;
+            marksHeading.textContent = marks;
+        }
+
+        function deductMarks() {
+            marks -= 5;
+            marksHeading.textContent = marks;
+        }
+
+        addButton.addEventListener("click", addMarks);
+        deductButton.addEventListener("click", deductMarks);
+    </script>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Counter</title>
+</head>
+<body>
+
+    <h1 id="age">Age: 18</h1>
+
+    <button id="birthdayBtn">Birthday</button>
+    <button id="backBtn">Go Back One Year</button>
+
+    <script>
+        let age = 18;
+
+        let ageHeading = document.querySelector("#age");
+        let birthdayBtn = document.querySelector("#birthdayBtn");
+        let backBtn = document.querySelector("#backBtn");
+
+        function incrementAge() {
+            age++;
+            ageHeading.innerHTML = "Age: " + age;
+        }
+
+        function decrementAge() {
+            age--;
+            ageHeading.innerHTML = "Age: " + age;
+        }
+
+        birthdayBtn.addEventListener("click", incrementAge);
+        backBtn.addEventListener("click", decrementAge);
+    </script>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light Bulb Status</title>
+</head>
+<body>
+
+    <h1 id="bulbStatus">Bulb is OFF</h1>
+
+    <button id="onBtn">Turn ON</button>
+    <button id="offBtn">Turn OFF</button>
+
+    <script>
+        let heading = document.querySelector("#bulbStatus");
+        let onBtn = document.querySelector("#onBtn");
+        let offBtn = document.querySelector("#offBtn");
+
+        function turnOn() {
+            heading.innerHTML = "Bulb is ON";
+        }
+
+        function turnOff() {
+            heading.innerHTML = "Bulb is OFF";
+        }
+
+        onBtn.addEventListener("click", turnOn);
+        offBtn.addEventListener("click", turnOff);
+
+
+
+
+
+
+
+
+
+
+
+
+let number = 7;
+
+if (number % 2 === 0) {
+    console.log(number + " is Even");
+} else {
+    console.log(number + " is Odd");
+}
+
+
+
+
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+</body>
+</html>
+
+
+
+</body>
+</html>
+
+
+</body>
+</html>

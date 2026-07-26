@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>assiggment3</h1>
+
+</body>
+</html>
+
+
+
+<script>
+
+// ==================== MIXED CHALLENGE 1 ====================
+
+let obtainedMarks = 72;
+let passingMarks = 40;
+let attendance = 85;
+let requiredAttendance = 75;
+
+if (obtainedMarks >= passingMarks) {
+    console.log("Student Passed");
+} else {
+    console.log("Student Failed");
+}
+
+if (attendance >= requiredAttendance) {
+    console.log("Attendance Requirement Met");
+} else {
+    console.log("Attendance Requirement Not Met");
+}
+
+if (obtainedMarks >= passingMarks && attendance >= requiredAttendance) {
+    console.log("Can Sit in Final Exam");
+} else {
+    console.log("Cannot Sit in Final Exam");
+}
+
+if (obtainedMarks > 70 || attendance > 90) {
+    console.log("Scholarship Qualified");
+} else {
+    console.log("Scholarship Not Qualified");
+}
+
+console.log(attendance >= requiredAttendance);
+console.log(obtainedMarks === passingMarks);
+
+
+// ==================== MIXED CHALLENGE 2 ====================
+
+let cartTotal = 5500;
+let minimumOrder = 3000;
+let walletBalance = 4000;
+let premiumMember = true;
+
+if (cartTotal >= minimumOrder) {
+    console.log("Minimum Order Reached");
+} else {
+    console.log("Minimum Order Not Reached");
+}
+
+if (walletBalance >= cartTotal) {
+    console.log("Enough Balance");
+} else {
+    console.log("Not Enough Balance");
+}
+
+if (cartTotal >= minimumOrder && walletBalance >= cartTotal) {
+    console.log("Order Placed");
+} else {
+    console.log("Order Cannot Be Placed");
+}
+
+if (premiumMember || cartTotal > 5000) {
+    console.log("Free Delivery");
+} else {
+    console.log("No Free Delivery");
+}
+
+console.log(walletBalance >= cartTotal);
+console.log(premiumMember === true);
+
+
+// ==================== MIXED CHALLENGE 3 ====================
+
+let playerLevel = 18;
+let requiredLevel = 15;
+let coins = 1800;
+let requiredCoins = 2000;
+let premiumPass = true;
+
+if (playerLevel >= requiredLevel) {
+    console.log("Level Requirement Met");
+} else {
+    console.log("Level Requirement Not Met");
+}
+
+if (coins >= requiredCoins) {
+    console.log("Enough Coins");
+} else {
+    console.log("Not Enough Coins");
+}
+
+if (playerLevel >= requiredLevel && coins >= requiredCoins) {
+    console.log("Special Mission Unlocked");
+} else {
+    console.log("Cannot Unlock Mission");
+}
+
+if (premiumPass || playerLevel > 20) {
+    console.log("VIP Content Access");
+} else {
+    console.log("No VIP Access");
+}
+
+console.log(requiredCoins <= coins);
+console.log(premiumPass !== false);
+
+
+// ==================== MIXED CHALLENGE 4 ====================
+
+let accountBalance = 50000;
+let withdrawalAmount = 15000;
+let pinVerified = true;
+let dailyLimit = 20000;
+
+if (withdrawalAmount <= dailyLimit) {
+    console.log("Within Daily Limit");
+} else {
+    console.log("Daily Limit Exceeded");
+}
+
+if (accountBalance >= withdrawalAmount) {
+    console.log("Sufficient Balance");
+} else {
+    console.log("Insufficient Balance");
+}
+
+if (pinVerified && accountBalance >= withdrawalAmount) {
+    console.log("Withdrawal Approved");
+} else {
+    console.log("Withdrawal Rejected");
+}
+
+if (accountBalance > 100000 || pinVerified) {
+    console.log("Special Withdrawal Allowed");
+} else {
+    console.log("Special Withdrawal Not Allowed");
+}
+
+console.log(withdrawalAmount <= dailyLimit);
+console.log(pinVerified === true);
+
+
+// ==================== MIXED CHALLENGE 5 ====================
+
+let age = 19;
+let minimumAge = 18;
+let registeredParticipants = 480;
+let maximumParticipants = 500;
+let vipInvite = false;
+
+if (age >= minimumAge) {
+    console.log("Age Requirement Met");
+} else {
+    console.log("Age Requirement Not Met");
+}
+
+if (registeredParticipants < maximumParticipants) {
+    console.log("Seats Available");
+} else {
+    console.log("No Seats Available");
+}
+
+if (age >= minimumAge && registeredParticipants < maximumParticipants) {
+    console.log("Registration Allowed");
+} else {
+    console.log("Registration Not Allowed");
+}
+
+if (vipInvite || age > 25) {
+    console.log("VIP Area Access");
+} else {
+    console.log("No VIP Access");
+}
+
+console.log(registeredParticipants < maximumParticipants);
+console.log(vipInvite !== true);
+
+
+// ==================== MIXED CHALLENGE 6 ====================
+
+let experience = 3;
+let requiredExperience = 2;
+let degreeCompleted = true;
+let referralAvailable = false;
+
+if (experience >= requiredExperience) {
+    console.log("Enough Experience");
+} else {
+    console.log("Not Enough Experience");
+}
+
+if (degreeCompleted) {
+    console.log("Degree Completed");
+} else {
+    console.log("Degree Not Completed");
+}
+
+if (experience >= requiredExperience && degreeCompleted) {
+    console.log("Eligible For Interview");
+} else {
+    console.log("Not Eligible For Interview");
+}
+
+if (degreeCompleted || referralAvailable) {
+    console.log("Priority Consideration");
+} else {
+    console.log("No Priority Consideration");
+}
+
+console.log(experience >= requiredExperience);
+console.log(referralAvailable === true);
+
+
+// ==================== MIXED CHALLENGE 7 ====================
+
+let testScore = 82;
+let requiredScore = 75;
+let documentsSubmitted = true;
+let sportsQuota = false;
+
+if (testScore >= requiredScore) {
+    console.log("Score Requirement Met");
+} else {
+    console.log("Score Requirement Not Met");
+}
+
+if (documentsSubmitted) {
+    console.log("Documents Submitted");
+} else {
+    console.log("Documents Missing");
+}
+
+if (testScore >= requiredScore && documentsSubmitted) {
+    console.log("Admission Granted");
+} else {
+    console.log("Admission Not Granted");
+}
+
+if (sportsQuota || testScore > 90) {
+    console.log("Alternative Admission Path Available");
+} else {
+    console.log("No Alternative Admission Path");
+}
+
+console.log(testScore >= requiredScore);
+console.log(sportsQuota === false);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
